@@ -42,7 +42,44 @@ Dal piccolo menu ho sistemato i parametri per avere un'estrusione corretta, per 
 
 Seleziono Border e utilizzo il comando Align riferito all'asse Z per allineare correttamente la figura nella parte superiore ed inferiore
 
-![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/tutorial/11.png) ![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/tutorial/12.png)
+![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/tutorial/11.png)![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/tutorial/12.png)
+
+## Testa della vite
+
+Come prima cosa seleziono una sfera e ne il numero lati che la compongono (8 segments), elimino i segmenti che non mi servono per evitare facce triangolari e N-gons ed elimino la parte inferiore del solito creando una semisfera
+
+![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/tutorial/13.png)  
+![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/tutorial/14.png)
+
+Ammorbidisco la figura usando Turbosmooth ed elimino le eventuali facce triangolare che verranno a formarsi
+
+![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/tutorial/15.png)
+
+Per modellare la figura sulla base della vite utilizzo maggiormente Edit Poly > Vertex. Mantengo una sorta di "cupola" molto bassa e creo una base rettilinea, l'unione tra queste due parti la ho smorzata con l'aggiunta di un loop, per evitare che l'angolo sia troppo smussato quando utilizzerò nuovamente Turbosmooth, per fare ciò ho selezionato i segmenti della base ed ho cliccato Shift+3.
+
+![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/tutorial/16.png)
+
+Per creare le scanalature all'interno creo due solidi uguali con il comando Box, adattando la loro forma alla figura della vite, le posiziono sopra la "testa", formando una croce.
+
+![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/tutorial/17.png) ![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/tutorial/18.png)
+
+Per sottrarre la croce alla testa utilizzo il comando Bolean, nella categoria Compound Objects. Seleziono la testa, poi Bolean, poi scelgo l'opzione Subtract e poi clicco Add Operands e seleziono le due Box.
+
+![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/tutorial/19.png)
+
+Utilizzo il comando Shell per dare spessore all'oggetto
+
+![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/tutorial/20.png)
+
+Elimino le facce triangolari ed aggiusto la maglia attraverso lo spostamento dei Vertex
+
+![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/tutorial/21.png)
+
+## Risultato:
+![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/tutorial/22.png)
+
+
+
 
 
 
