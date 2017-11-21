@@ -1,4 +1,4 @@
-## Struttura principale
+## Struttura principale - Parte 1
 Come prima cosa definisco la struttura principale del mobile, la quale ha carattere modulare. Prendo in considerazione le misure fornite dal catalogo IKEA e le dimezzo per lavorare più comodamente con il programma.
 Incomincio creando la parte di struttura come nell'immagine seguente:
 
@@ -42,7 +42,40 @@ Per creare il foro dove andrà a passare la vite, utilizzo un cilindro ed il com
 
 ![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/tutorial/31.png)
 
+## Struttura principale - Parte 2
+Ora inizio la seconda parte della struttura del mobile, come rappresentato nelle istruzioni del prodotto IKEA:
+![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/ref/Struttura_principale_riverimento_3.png)
+Inizio la modellazione creando con lo strumento Box un parallelepipedo di misure 50x1x1
 
+![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/tutorial/32.png)
 
+Con il comando Edit Poly > Edges seleziono i lati del parallelepipedo che con il comando  Shift+3 (assegnato a Swift Loop) andranno a creare dei loop che definiranno la bucatura del componente. Le bucature avranno una profondità di 0,6 ed una larghezza e lunghezza pari a 1.
+
+![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/tutorial/33.png)
+
+Utilizzo il comando Shell per dare spessore, pari a 0,06.
+
+![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/tutorial/34.png)
+
+Come nel componente precedente modifico la forma della faccia per creare un "piedino d'appoggio", utilizzando sempre Swift Loop e modificando la forma con il comando muovi e ridimensiona. 
+
+![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/tutorial/35.png)
+
+Adesso devo creare i dettagli del componente che sono degli agganci con delle bucature per le viti.
+Incomincio con un Box di misura casuale, che andrò a ridimensionare alla fine in base alla struttura precedente.
+
+![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/tutorial/38.png)
+
+Seleziono Edit Poly > Edges e con il comando Chamfer smusso gli angoli per renderli arrotondati. Creo una smussatura di 0,456 avente 5 loop (valori da inserire nel piccolo menù del comando).
+
+![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/tutorial/37.png)
+
+Per creare il buco interno creo un cilindro e lo interseco alla figura appena creata (tenendo conto delle proporzioni osservando l'immagine delle istruzioni), seleziono la figura in verde, seleziono dal menu di modifica principale Compound objects > Bolean > Subtract > Add operands e seleziono il cilindro.
+
+![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/tutorial/36.png)
+
+Ora con il comando Edit poly > Vertex modifico la figura per renderla più realistica e la ridimensiono:
+
+![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/tutorial/39.png)
 
 
