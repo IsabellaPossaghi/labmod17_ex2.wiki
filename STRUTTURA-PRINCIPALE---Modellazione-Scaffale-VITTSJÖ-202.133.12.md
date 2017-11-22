@@ -1,4 +1,20 @@
-## Struttura principale - Parte 1
+## Struttura principale - Parte 1 - Dettaglio dell'asta verticale
+
+Inizio la modellazione del dettaglio che servirà per l'incastro dei componenti, come riportato nella figura delle istruzioni:
+![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/ref/Struttura_principale_riferimento_2.png)
+
+Inizio creando un Box di dimensioni 1x1x1, successivamente con il comando Edit Poly > Edges, seleziono i bordi della faccia superiore e con il comando Swift Loop divido la faccia in due come riportato in figura, per definire la porzione di solido che andrò ad inclinare.
+
+![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/tutorial/41.png)
+
+Seleziono la faccia che andrò a forare creando il buco che verrà occupato dalla vite nell'assemblamento dei componenti. Seleziono dunque il comando Tesselate ed imposto dal menù una tensione pari a 0 ed un'iterazioni pari a 1: in questo modo la faccia sarà divisa ora in 4 quadrati uguali e modificabili.
+
+![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/tutorial/42.png)
+
+
+
+
+## Struttura principale - Parte 2
 Come prima cosa definisco la struttura principale del mobile, la quale ha carattere modulare. Prendo in considerazione le misure fornite dal catalogo IKEA e le dimezzo per lavorare più comodamente con il programma.
 Incomincio creando la parte di struttura come nell'immagine seguente:
 
