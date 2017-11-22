@@ -11,6 +11,24 @@ Seleziono la faccia che andrò a forare creando il buco che verrà occupato dall
 
 ![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/tutorial/42.png)
 
+Seleziono con il comando Vertex i vertici che voglio connettere tra loro formando una delle diagonali del quadrato più grande, poi clicco Connect. Ripeto il procedimento per la seconda diagonale.
+
+![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/tutorial/43.png)
+
+Ora il mio quadrato più grande è suddiviso in 8 parti. Seleziono il vertice centrale ed utilizzo il comando Chamfer, creando un ottagono ed inserisco il valore nel menù 0,149.
+
+![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/tutorial/44.png)
+
+Adesso seleziono i con il comando Edit Poly > Edges i segmenti "a coppie" (ogni coppia sarà composta da un segmento che appartiene al quadrato principale ed un altro che rappresenta uno dei lati dell'ottagono). Per ogni coppia selezionata utilizzo il comando Connect ed imposto il numero di segmenti su 6. 
+Passo a Edit Poly > Vertex e seleziono i vertici appartenenti all'ottagono, poi utilizzo il comando Spherify. 
+L'ottagono sarà ora un cerchio.
+
+![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/tutorial/45.png)
+
+Adesso rendo il mio solido il più possibile simile all'incastro nelle istruzioni. Incomincio selezionando tutti i vertici del cerchio e lo sposto leggermente più in alto, succesivamente seleziono i vertici della parte superiore (quella NON modificata con il foro) e con il comando Ridimensiona e Sposta li faccio convergere leggermente verso l'interno. Utilizzo il comando Shell con valore 0,06.
+
+![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/tutorial/46.png)
+
 
 
 
