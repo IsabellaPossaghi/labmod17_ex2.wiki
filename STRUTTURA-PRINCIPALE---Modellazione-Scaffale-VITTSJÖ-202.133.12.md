@@ -40,6 +40,14 @@ Il procedimento è praticamente uguale a quello illustrato precedentemente, perc
 
 ![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/tutorial/62.png)
 
+Adesso ripeto il procedimento per creare il foro da entrambe le facce. Seleziono una dei due "fori" con la relativa faccia non ancora eliminata e lo estrudo in modo da creare il bordo interno.
+
+![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/tutorial/63.png)
+![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/tutorial/64.png)
+Seleziono una dei due "fori" con la relativa faccia non ancora eliminata e lo estrudo in modo da creare il bordo interno.
+
+
+
 
 
 
@@ -110,22 +118,4 @@ Utilizzo il comando Shell per dare spessore, pari a 0,06.
 Come nel componente precedente modifico la forma della faccia per creare un "piedino d'appoggio", utilizzando sempre Swift Loop e modificando la forma con il comando muovi e ridimensiona. 
 
 ![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/tutorial/35.png)
-
-Adesso devo creare i dettagli del componente che sono degli agganci con delle bucature per le viti.
-Incomincio con un Box di misura casuale, che andrò a ridimensionare alla fine in base alla struttura precedente.
-
-![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/tutorial/38.png)
-
-Seleziono Edit Poly > Edges e con il comando Chamfer smusso gli angoli per renderli arrotondati. Creo una smussatura di 0,456 avente 5 loop (valori da inserire nel piccolo menù del comando).
-
-![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/tutorial/37.png)
-
-Per creare il buco interno creo un cilindro e lo interseco alla figura appena creata (tenendo conto delle proporzioni osservando l'immagine delle istruzioni), seleziono la figura in verde, seleziono dal menu di modifica principale Compound objects > Bolean > Subtract > Add operands e seleziono il cilindro.
-
-![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/tutorial/36.png)
-
-Ora con il comando Edit poly > Vertex modifico la figura per renderla più realistica e la ridimensiono:
-
-![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/tutorial/39.png)
-
 
