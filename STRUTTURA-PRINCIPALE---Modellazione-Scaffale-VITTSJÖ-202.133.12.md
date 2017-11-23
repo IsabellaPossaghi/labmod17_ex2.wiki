@@ -1,6 +1,7 @@
 ## Struttura principale - Parte 1 - Dettaglio dell'asta verticale
 
 Inizio la modellazione del dettaglio che servirà per l'incastro dei componenti, come riportato nella figura delle istruzioni:
+
 ![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/ref/Struttura_principale_riferimento_2.png)
 
 Inizio creando un Box di dimensioni 1x1x1, successivamente con il comando Edit Poly > Edges, seleziono i bordi della faccia superiore e con il comando Swift Loop divido la faccia in due come riportato in figura, per definire la porzione di solido che andrò ad inclinare.
@@ -29,10 +30,24 @@ Adesso rendo il mio solido il più possibile simile all'incastro nelle istruzion
 
 ![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/tutorial/46.png)
 
+## Struttura principale - Parte 2 - Dettaglio asta orizzontale
+
+Modello un altro dettaglio del mobile, quello appartenente all'asta orizzontale:
+
+![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/ref/Struttura_principale_riferimento_5.png)
+
+Il procedimento è praticamente uguale a quello illustrato precedentemente, perchè l'unica difficoltà è quella di ottenere il foro. Incomincio creando un Box di dimensioni variabili ma riconducibili al dettaglio. Seleziono con Edges i lati di una delle facce laterali e con Sfift Loop creo un loop che divide il solido in due. Seleziono con Edit Poly > Edges i segmenti che devono essere smussati ed applico Chamfer.
+
+![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/tutorial/62.png)
 
 
 
-## Struttura principale - Parte 2
+
+
+
+
+
+## Struttura principale - Parte 3
 Come prima cosa definisco la struttura principale del mobile, la quale ha carattere modulare. Prendo in considerazione le misure fornite dal catalogo IKEA e le dimezzo per lavorare più comodamente con il programma.
 Incomincio creando la parte di struttura come nell'immagine seguente:
 
