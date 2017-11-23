@@ -70,7 +70,38 @@ Adesso con la selezione Polygon vado ad utilizzare il comando Bevel con un valor
 Cambio la visuale e con la Selezione Vertex ed il comando Scale muovo i vertici delle facce appena estruse verso l'interno, ottenendo una situazione come in figura:
 
 ![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/tutorial/53.png)
+![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/tutorial/54.png)
 
+Adesso seleziono con Polygon solamente la faccia circolare superiore ed inserisco al centro di essa un vertice con Insert Vertex (per questa operazione ho attivano gli Snap Pivot ed Edndpoint), automaticamente si creeranno degli Edges che uniscono i "lati" del cerchio con il centro.
+
+![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/tutorial/55.png)
+
+Adesso elimino gli Edges che non mi servono (per facilitare le operazioni successive) con Remove, mantenendone solo 4, formando una croce.
+
+![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/tutorial/56.png)
+
+Uso come metodo di selezione Vertex e creo con il comando Connect gli Edges che uniranno le mie diagonali del quadrato.
+
+![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/tutorial/57.png)
+
+Ora creo un nuovo solido con Box, di dimensioni in Lunghezza e Larghezza simili alla bucatura superiore della vite. Con il comando Edit Poly elimino le facce che non mi servono, mantenendo solo quella superiore. Ora la figura è bidimensionale, in questo modo potremo usare successivamente il comando Bridge, altrimenti impossibile perchè ad ogni Edge è possibile connettere solo due facce.
+
+Adesso posiziono la figura sopra il solido utilizzando sempre gli Snap.
+
+![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/tutorial/58.png)
+
+Ruoto la figura di 45° gradi secondo l'asse Z.
+
+![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/tutorial/59.png)
+
+Adesso con il comando Attach rendo la figura bidimensionale e il solido un unico oggetto. Successivamente utilizzo il comando Bridge per connettere "a coppie" gli Edges del rettangolo e del solido, creando delle facce.
+Seleziono la faccia centrale rettangolare e con il comando Extrude la modifico ottenendo la concavità.
+
+![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/tutorial/60.png)
+
+Con il comando Attach unisco il corpo della vite ed il solido appena ottenuto.
+
+![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/tutorial/61.png)
 
 ## Testa della vite
 
