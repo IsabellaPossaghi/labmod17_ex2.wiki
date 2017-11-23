@@ -45,6 +45,33 @@ Seleziono Border e utilizzo il comando Align riferito all'asse Z per allineare c
 
 ![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/tutorial/11.png)![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/tutorial/12.png)
 
+## Testa della vite 122158_143131
+
+Per iniziare la modellazione parto da un cilindro con molte Sides per ottenere la scanalatura dell'immagine di riferimento, io ne ho create 40 (il numero deve essere pari).
+
+![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/tutorial/48.png) 
+
+Ora seleziono il comando Edit Poly > Polygon e seleziono le faccia superiore ed inferiore, poi applico il comando Inset con valore 2.
+
+![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/tutorial/49.png)
+
+Adesso seleziono con Vertex un vertice si ed uno no, sia nella parte superiore che inferiore (i punti selezionati nella parte superiore ed inferiore devono essere sullo stesso Edge), poi con il comando Scale riduco fino ad ottenere la scanalatura.
+
+![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/tutorial/50.png)
+
+Utilizzando Scale e riducendo, i vertici purtroppo sono spostati verso l'interno della figura, quindi utilizzo il comando Move per sistemarli.
+
+![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/tutorial/51.png)
+
+Adesso con la selezione Polygon vado ad utilizzare il comando Bevel con un valore di estrusione pari a 3 sulla faccia circolare superiore ed inferiore.
+
+![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/tutorial/52.png)
+
+Cambio la visuale e con la Selezione Vertex ed il comando Scale muovo i vertici delle facce appena estruse verso l'interno, ottenendo una situazione come in figura:
+
+![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/tutorial/53.png)
+
+
 ## Testa della vite
 
 Come prima cosa seleziono una sfera e ne il numero lati che la compongono (8 segments), elimino i segmenti che non mi servono per evitare facce triangolari e N-gons ed elimino la parte inferiore del solito creando una semisfera
