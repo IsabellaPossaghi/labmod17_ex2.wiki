@@ -103,9 +103,41 @@ Con il comando Attach unisco il corpo della vite ed il solido appena ottenuto.
 
 ![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/tutorial/61.png)
 
-## Testa della vite
+## Testa della vite 107615_107616 (Metodo Senza Boleane)
 
-Come prima cosa seleziono una sfera e ne il numero lati che la compongono (8 segments), elimino i segmenti che non mi servono per evitare facce triangolari e N-gons ed elimino la parte inferiore del solito creando una semisfera
+Inizio creando un cilindro con 20 Sides e di altezza variabile (non mi interessa al momento)
+
+![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/tutorial/65.png)
+
+Seleziono con Edit Poly > Edges i segmenti che definiscono la faccia superiore ed applico Chamfer smussando così l'angolo.
+
+![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/tutorial/66.png)
+
+Con la selezione Vertex vado a modificare la forma del solido fino ad ottenerne una simile alla figura presente nelle istruzioni
+
+![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/tutorial/67.png)
+
+Adesso inizio il procedimento che ho adottato anche per il componente precedente e credo una croce con due rettangoli, la quale andrà a definire la bucatura della testa della vite. Poi incomincio ad unire i vertici tra loro con Connect per avere lo stesso numero di Edges (12) tra la croce e la faccia alla quale verrà sovrapposta.
+
+![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/tutorial/68.png)
+
+Sempre come per il componente precedente, posiziono con l'aiuto degli Snap la croce al centro dell'oggetto ed elimino la faccia sottostante che non mi interessa più. Ora rendo il solido e la croce un unico oggetto con Attach. Adesso sarà possibile utilizzare il comando Bridge per collegare "le coppie" di Edges, creando delle facce.
+
+![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/tutorial/69.png)
+
+Seleziono la croce e la estrudo verso il basso per ottenere la concavità e modifico con Scale e Move e con la selezione Vertex per ottenere una forma più proporzionata. Unisco La testa con la base con Attach.
+
+![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/tutorial/70.png)
+![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/tutorial/71.png)
+![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/tutorial/72.png)
+
+
+
+
+
+
+## Testa della vite 107615_107616 (Metodo con Boleane)
+Come prima cosa seleziono una sfera e ne il numero lati che la compongono (8 segments), elimino i segmenti che non mi servono per evitare facce triangolari e N-gons ed elimino la parte inferiore del solido creando una semisfera
 
 ![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/tutorial/13.png)  
 ![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/tutorial/14.png)
