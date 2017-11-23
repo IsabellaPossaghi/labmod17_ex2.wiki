@@ -2,6 +2,7 @@
 Inizio modellazione di uno dei piccoli componenti dello scaffale: la seconda vite riportata sulle istruzioni del mobile:
 ![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/ref/Componenti%20oggetto.png)
 ## Corpo della vite
+Questo oggetto farà parte della modellazione sia della vite 122158_143131, sia della vite 107615_107616. 
 Come base per la sua modellazione ho optato per una spirale (Helix) selezionandola dal menu degli Object Type. 
 Importante è mantenere lo stesso parametro nelle caselle riferite a Radius 1 e Radius 2.
 
