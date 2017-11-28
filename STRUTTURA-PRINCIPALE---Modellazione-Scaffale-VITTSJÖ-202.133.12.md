@@ -100,6 +100,11 @@ Utilizzo il comando Extrude per applicare alla faccia dello spessore.
 
 ![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/tutorial/31.png)
 
+## NOTA:
+Al posto del comando Attach per unire il dettaglio posso utilizzare il comando Bridge, creando una maglia continua. Il comando attach sarà utilizzato solamente per rendere il dettaglio e la struttura un oggetto unico (visivamente, acquisisce lo stesso colore).
+
+![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/tutorial/73.png)
+
 ## Struttura principale - Parte 2
 Ora inizio la seconda parte della struttura del mobile, come rappresentato nelle istruzioni del prodotto IKEA:
 ![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/ref/Struttura_principale_riverimento_3.png)
@@ -119,3 +124,6 @@ Come nel componente precedente modifico la forma della faccia per creare un "pie
 
 ![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/tutorial/35.png)
 
+Con il comando ruota lo posiziono correttamente in verticale, come nell'immagine delle istruzioni:
+
+![](https://github.com/IsabellaPossaghi/labmod17_ex2/blob/master/img/tutorial/74.png)
